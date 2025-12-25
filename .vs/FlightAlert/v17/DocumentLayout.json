@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA82B156-9BB4-4B65-8346-C2265ADD38A3}|src\\FlightAlert.Domain\\FlightAlert.Domain.csproj|c:\\users\\thiago\\workspace\\flightalert\\src\\flightalert.domain\\interfaces\\ifligthapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA82B156-9BB4-4B65-8346-C2265ADD38A3}|src\\FlightAlert.Domain\\FlightAlert.Domain.csproj|solutionrelative:src\\flightalert.domain\\interfaces\\ifligthapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA82B156-9BB4-4B65-8346-C2265ADD38A3}|src\\FlightAlert.Domain\\FlightAlert.Domain.csproj|c:\\users\\thiago\\workspace\\flightalert\\src\\flightalert.domain\\entities\\pricealert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA82B156-9BB4-4B65-8346-C2265ADD38A3}|src\\FlightAlert.Domain\\FlightAlert.Domain.csproj|solutionrelative:src\\flightalert.domain\\entities\\pricealert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365748C8-9378-4159-B472-A2917416B26F}|src\\FlightAlert.Infrastructure\\FlightAlert.Infrastructure.csproj|c:\\users\\thiago\\workspace\\flightalert\\src\\flightalert.infrastructure\\email\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365748C8-9378-4159-B472-A2917416B26F}|src\\FlightAlert.Infrastructure\\FlightAlert.Infrastructure.csproj|solutionrelative:src\\flightalert.infrastructure\\email\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA82B156-9BB4-4B65-8346-C2265ADD38A3}|src\\FlightAlert.Domain\\FlightAlert.Domain.csproj|c:\\users\\thiago\\workspace\\flightalert\\src\\flightalert.domain\\entities\\checkprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA82B156-9BB4-4B65-8346-C2265ADD38A3}|src\\FlightAlert.Domain\\FlightAlert.Domain.csproj|solutionrelative:src\\flightalert.domain\\entities\\checkprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365748C8-9378-4159-B472-A2917416B26F}|src\\FlightAlert.Infrastructure\\FlightAlert.Infrastructure.csproj|c:\\users\\thiago\\workspace\\flightalert\\src\\flightalert.infrastructure\\externalapis\\flightapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365748C8-9378-4159-B472-A2917416B26F}|src\\FlightAlert.Infrastructure\\FlightAlert.Infrastructure.csproj|solutionrelative:src\\flightalert.infrastructure\\externalapis\\flightapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA82B156-9BB4-4B65-8346-C2265ADD38A3}|src\\FlightAlert.Domain\\FlightAlert.Domain.csproj|c:\\users\\thiago\\workspace\\flightalert\\src\\flightalert.domain\\valueobjects\\numberpassengers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA82B156-9BB4-4B65-8346-C2265ADD38A3}|src\\FlightAlert.Domain\\FlightAlert.Domain.csproj|solutionrelative:src\\flightalert.domain\\valueobjects\\numberpassengers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA82B156-9BB4-4B65-8346-C2265ADD38A3}|src\\FlightAlert.Domain\\FlightAlert.Domain.csproj|c:\\users\\thiago\\workspace\\flightalert\\src\\flightalert.domain\\enums\\alertstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA82B156-9BB4-4B65-8346-C2265ADD38A3}|src\\FlightAlert.Domain\\FlightAlert.Domain.csproj|solutionrelative:src\\flightalert.domain\\enums\\alertstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA82B156-9BB4-4B65-8346-C2265ADD38A3}|src\\FlightAlert.Domain\\FlightAlert.Domain.csproj|c:\\users\\thiago\\workspace\\flightalert\\src\\flightalert.domain\\interfaces\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA82B156-9BB4-4B65-8346-C2265ADD38A3}|src\\FlightAlert.Domain\\FlightAlert.Domain.csproj|solutionrelative:src\\flightalert.domain\\interfaces\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C85E574-9F90-4FE4-A57D-3934564B296A}|src\\FlightAlert.Functions\\FlightAlert.Functions.csproj|c:\\users\\thiago\\workspace\\flightalert\\src\\flightalert.functions\\triggers\\fligthalert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C85E574-9F90-4FE4-A57D-3934564B296A}|src\\FlightAlert.Functions\\FlightAlert.Functions.csproj|solutionrelative:src\\flightalert.functions\\triggers\\fligthalert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA82B156-9BB4-4B65-8346-C2265ADD38A3}|src\\FlightAlert.Domain\\FlightAlert.Domain.csproj|c:\\users\\thiago\\workspace\\flightalert\\src\\flightalert.domain\\valueobjects\\cabinclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA82B156-9BB4-4B65-8346-C2265ADD38A3}|src\\FlightAlert.Domain\\FlightAlert.Domain.csproj|solutionrelative:src\\flightalert.domain\\valueobjects\\cabinclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA82B156-9BB4-4B65-8346-C2265ADD38A3}|src\\FlightAlert.Domain\\FlightAlert.Domain.csproj|c:\\users\\thiago\\workspace\\flightalert\\src\\flightalert.domain\\valueobjects\\emailaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA82B156-9BB4-4B65-8346-C2265ADD38A3}|src\\FlightAlert.Domain\\FlightAlert.Domain.csproj|solutionrelative:src\\flightalert.domain\\valueobjects\\emailaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PriceAlert.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Domain\\Entities\\PriceAlert.cs",
+              "RelativeDocumentMoniker": "src\\FlightAlert.Domain\\Entities\\PriceAlert.cs",
+              "ToolTip": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Domain\\Entities\\PriceAlert.cs",
+              "RelativeToolTip": "src\\FlightAlert.Domain\\Entities\\PriceAlert.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:29:30.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CheckPrice.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Domain\\Entities\\CheckPrice.cs",
+              "RelativeDocumentMoniker": "src\\FlightAlert.Domain\\Entities\\CheckPrice.cs",
+              "ToolTip": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Domain\\Entities\\CheckPrice.cs",
+              "RelativeToolTip": "src\\FlightAlert.Domain\\Entities\\CheckPrice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:14:59.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Infrastructure\\Email\\EmailSender.cs",
+              "RelativeDocumentMoniker": "src\\FlightAlert.Infrastructure\\Email\\EmailSender.cs",
+              "ToolTip": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Infrastructure\\Email\\EmailSender.cs",
+              "RelativeToolTip": "src\\FlightAlert.Infrastructure\\Email\\EmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:07:18.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AlertStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Domain\\Enums\\AlertStatus.cs",
+              "RelativeDocumentMoniker": "src\\FlightAlert.Domain\\Enums\\AlertStatus.cs",
+              "ToolTip": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Domain\\Enums\\AlertStatus.cs",
+              "RelativeToolTip": "src\\FlightAlert.Domain\\Enums\\AlertStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:06:25.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FlightApi.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Infrastructure\\ExternalApis\\FlightApi.cs",
+              "RelativeDocumentMoniker": "src\\FlightAlert.Infrastructure\\ExternalApis\\FlightApi.cs",
+              "ToolTip": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Infrastructure\\ExternalApis\\FlightApi.cs",
+              "RelativeToolTip": "src\\FlightAlert.Infrastructure\\ExternalApis\\FlightApi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:05:35.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IEmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Domain\\Interfaces\\IEmailSender.cs",
+              "RelativeDocumentMoniker": "src\\FlightAlert.Domain\\Interfaces\\IEmailSender.cs",
+              "ToolTip": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Domain\\Interfaces\\IEmailSender.cs",
+              "RelativeToolTip": "src\\FlightAlert.Domain\\Interfaces\\IEmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:05:11.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IFligthAPI.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Domain\\Interfaces\\IFligthAPI.cs",
+              "RelativeDocumentMoniker": "src\\FlightAlert.Domain\\Interfaces\\IFligthAPI.cs",
+              "ToolTip": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Domain\\Interfaces\\IFligthAPI.cs",
+              "RelativeToolTip": "src\\FlightAlert.Domain\\Interfaces\\IFligthAPI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:04:23.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NumberPassengers.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Domain\\ValueObjects\\NumberPassengers.cs",
+              "RelativeDocumentMoniker": "src\\FlightAlert.Domain\\ValueObjects\\NumberPassengers.cs",
+              "ToolTip": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Domain\\ValueObjects\\NumberPassengers.cs",
+              "RelativeToolTip": "src\\FlightAlert.Domain\\ValueObjects\\NumberPassengers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T12:56:52.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmailAddress.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Domain\\ValueObjects\\EmailAddress.cs",
+              "RelativeDocumentMoniker": "src\\FlightAlert.Domain\\ValueObjects\\EmailAddress.cs",
+              "ToolTip": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Domain\\ValueObjects\\EmailAddress.cs",
+              "RelativeToolTip": "src\\FlightAlert.Domain\\ValueObjects\\EmailAddress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T12:56:29.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CabinClass.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Domain\\ValueObjects\\CabinClass.cs",
+              "RelativeDocumentMoniker": "src\\FlightAlert.Domain\\ValueObjects\\CabinClass.cs",
+              "ToolTip": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Domain\\ValueObjects\\CabinClass.cs",
+              "RelativeToolTip": "src\\FlightAlert.Domain\\ValueObjects\\CabinClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T12:55:29.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FligthAlert.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Functions\\Triggers\\FligthAlert.cs",
+              "RelativeDocumentMoniker": "src\\FlightAlert.Functions\\Triggers\\FligthAlert.cs",
+              "ToolTip": "C:\\Users\\Thiago\\WorkSpace\\FlightAlert\\src\\FlightAlert.Functions\\Triggers\\FligthAlert.cs",
+              "RelativeToolTip": "src\\FlightAlert.Functions\\Triggers\\FligthAlert.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T12:10:06.934Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

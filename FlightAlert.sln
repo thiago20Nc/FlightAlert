@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36121.58
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{F990C2D0-8D1F-4D23-B82C-CCD4844404E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlightAlert.Functions", "src\FlightAlert.Functions\FlightAlert.Functions.csproj", "{4C85E574-9F90-4FE4-A57D-3934564B296A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlightAlert.Domain", "src\FlightAlert.Domain\FlightAlert.Domain.csproj", "{CA82B156-9BB4-4B65-8346-C2265ADD38A3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlightAlert.Application", "src\FlightAlert.Application\FlightAlert.Application.csproj", "{BADA8A11-D3FA-49C8-998E-3A89A6984D17}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlightAlert.Infrastructure", "src\FlightAlert.Infrastructure\FlightAlert.Infrastructure.csproj", "{365748C8-9378-4159-B472-A2917416B26F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlightAlert.Test", "tests\FlightAlert.Test\FlightAlert.Test.csproj", "{20668A81-9944-4C73-BD30-91125FC8A7D8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4C85E574-9F90-4FE4-A57D-3934564B296A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C85E574-9F90-4FE4-A57D-3934564B296A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C85E574-9F90-4FE4-A57D-3934564B296A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C85E574-9F90-4FE4-A57D-3934564B296A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CA82B156-9BB4-4B65-8346-C2265ADD38A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA82B156-9BB4-4B65-8346-C2265ADD38A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA82B156-9BB4-4B65-8346-C2265ADD38A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA82B156-9BB4-4B65-8346-C2265ADD38A3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BADA8A11-D3FA-49C8-998E-3A89A6984D17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BADA8A11-D3FA-49C8-998E-3A89A6984D17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BADA8A11-D3FA-49C8-998E-3A89A6984D17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BADA8A11-D3FA-49C8-998E-3A89A6984D17}.Release|Any CPU.Build.0 = Release|Any CPU
+		{365748C8-9378-4159-B472-A2917416B26F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{365748C8-9378-4159-B472-A2917416B26F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{365748C8-9378-4159-B472-A2917416B26F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{365748C8-9378-4159-B472-A2917416B26F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{20668A81-9944-4C73-BD30-91125FC8A7D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{20668A81-9944-4C73-BD30-91125FC8A7D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{20668A81-9944-4C73-BD30-91125FC8A7D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{20668A81-9944-4C73-BD30-91125FC8A7D8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{4C85E574-9F90-4FE4-A57D-3934564B296A} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{CA82B156-9BB4-4B65-8346-C2265ADD38A3} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{BADA8A11-D3FA-49C8-998E-3A89A6984D17} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{365748C8-9378-4159-B472-A2917416B26F} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{20668A81-9944-4C73-BD30-91125FC8A7D8} = {F990C2D0-8D1F-4D23-B82C-CCD4844404E6}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {35859D64-6091-4C93-900D-2F16F56240F0}
+	EndGlobalSection
+EndGlobal

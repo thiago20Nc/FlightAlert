@@ -1,0 +1,14 @@
+C:\Users\Thiago\WorkSpace\FlightAlert\tests\FlightAlert.Test\bin\Debug\net8.0\FlightAlert.Test.exe
+C:\Users\Thiago\WorkSpace\FlightAlert\tests\FlightAlert.Test\bin\Debug\net8.0\FlightAlert.Test.deps.json
+C:\Users\Thiago\WorkSpace\FlightAlert\tests\FlightAlert.Test\bin\Debug\net8.0\FlightAlert.Test.runtimeconfig.json
+C:\Users\Thiago\WorkSpace\FlightAlert\tests\FlightAlert.Test\bin\Debug\net8.0\FlightAlert.Test.dll
+C:\Users\Thiago\WorkSpace\FlightAlert\tests\FlightAlert.Test\bin\Debug\net8.0\FlightAlert.Test.pdb
+C:\Users\Thiago\WorkSpace\FlightAlert\tests\FlightAlert.Test\obj\Debug\net8.0\FlightAlert.Test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Thiago\WorkSpace\FlightAlert\tests\FlightAlert.Test\obj\Debug\net8.0\FlightAlert.Test.AssemblyInfoInputs.cache
+C:\Users\Thiago\WorkSpace\FlightAlert\tests\FlightAlert.Test\obj\Debug\net8.0\FlightAlert.Test.AssemblyInfo.cs
+C:\Users\Thiago\WorkSpace\FlightAlert\tests\FlightAlert.Test\obj\Debug\net8.0\FlightAlert.Test.csproj.CoreCompileInputs.cache
+C:\Users\Thiago\WorkSpace\FlightAlert\tests\FlightAlert.Test\obj\Debug\net8.0\FlightAlert.Test.dll
+C:\Users\Thiago\WorkSpace\FlightAlert\tests\FlightAlert.Test\obj\Debug\net8.0\refint\FlightAlert.Test.dll
+C:\Users\Thiago\WorkSpace\FlightAlert\tests\FlightAlert.Test\obj\Debug\net8.0\FlightAlert.Test.pdb
+C:\Users\Thiago\WorkSpace\FlightAlert\tests\FlightAlert.Test\obj\Debug\net8.0\FlightAlert.Test.genruntimeconfig.cache
+C:\Users\Thiago\WorkSpace\FlightAlert\tests\FlightAlert.Test\obj\Debug\net8.0\ref\FlightAlert.Test.dll

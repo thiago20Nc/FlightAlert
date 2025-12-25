@@ -1,0 +1,4 @@
+C:\Users\Thiago\WorkSpace\FlightAlert\src\FlightAlert.Infrastructure\obj\Debug\net8.0\FlightAlert.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Thiago\WorkSpace\FlightAlert\src\FlightAlert.Infrastructure\obj\Debug\net8.0\FlightAlert.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Thiago\WorkSpace\FlightAlert\src\FlightAlert.Infrastructure\obj\Debug\net8.0\FlightAlert.Infrastructure.AssemblyInfo.cs
+C:\Users\Thiago\WorkSpace\FlightAlert\src\FlightAlert.Infrastructure\obj\Debug\net8.0\FlightAlert.Infrastructure.csproj.CoreCompileInputs.cache
